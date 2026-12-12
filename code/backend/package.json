@@ -35,7 +35,7 @@
     "helmet": "^8.3.0",
     "jsonwebtoken": "^9.0.3",
     "migrate-mongo": "^14.0.7",
-    "mongodb": "^7.6.0",
+    "mongodb": "^7.9.0",
     "mongoose": "^9.10.1",
     "safedrop-code": "file:..",
     "zod": "^4.6.5"
